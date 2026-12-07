@@ -38,7 +38,7 @@ export default function FAQ() {
               <HelpCircle className="w-6 h-6" />
             </div>
           </div>
-          <h2 className="text-3xl font-bold mb-4 font-primary uppercase tracking-wide text-[var(--color-brand-dark)]">
+          <h2 className="text-2xl font-bold mb-4 font-primary uppercase tracking-wide text-[var(--color-brand-dark)]">
             Perguntas <span className="text-brand-gradient">Frequentes</span>
           </h2>
           <p className="text-[var(--color-brand-dark)]/70">Tire suas dúvidas sobre a metodologia, certificação e acesso.</p>

@@ -114,7 +114,7 @@ export default function LeadModal({ isOpen, onClose, checkoutUrl }: LeadModalPro
             >
               <X className="w-6 h-6" />
             </button>
-            <h2 className="text-3xl md:text-4xl font-bold text-white uppercase tracking-tight font-primary mb-2">
+            <h2 className="text-2xl md:text-3xl font-bold text-white uppercase tracking-tight font-primary mb-2">
               Falta Pouco!
             </h2>
             <p className="text-[var(--color-brand-light)]/60 font-secondary">

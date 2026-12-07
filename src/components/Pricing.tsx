@@ -25,7 +25,7 @@ export default function Pricing({ onOpenModal, isWaitingList = false }: PricingP
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 font-primary uppercase tracking-wide text-[var(--color-brand-dark)]">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 font-primary uppercase tracking-wide text-[var(--color-brand-dark)]">
             Investimento <span className="text-brand-gradient">Exclusivo</span>
           </h2>
           <p className="text-[var(--color-brand-dark)]/70 max-w-2xl mx-auto font-secondary">
@@ -42,7 +42,7 @@ export default function Pricing({ onOpenModal, isWaitingList = false }: PricingP
             transition={{ duration: 0.6 }}
             className="lg:col-span-7 flex flex-col justify-center"
           >
-            <h3 className="text-2xl font-bold mb-6 font-primary uppercase tracking-wide text-[var(--color-brand-dark)]">
+            <h3 className="text-xl font-bold mb-6 font-primary uppercase tracking-wide text-[var(--color-brand-dark)]">
               O que está incluso na sua matrícula:
             </h3>
             <ul className="space-y-4">
@@ -73,15 +73,15 @@ export default function Pricing({ onOpenModal, isWaitingList = false }: PricingP
                   {isWaitingList ? 'Lista de Espera' : 'Acesso Completo'}
                 </span>
                 
-                <h4 className="text-lg font-medium text-[var(--color-brand-dark)]/60 font-secondary uppercase tracking-widest mb-2">
+                <h4 className="text-base font-medium text-[var(--color-brand-dark)]/60 font-secondary uppercase tracking-widest mb-2">
                   Condições Especiais
                 </h4>
                 
                 <div className="mb-6">
-                  <span className="text-lg md:text-xl font-bold font-primary text-[var(--color-brand-dark)]/80 block mb-1">
+                  <span className="text-base md:text-lg font-bold font-primary text-[var(--color-brand-dark)]/80 block mb-1">
                     12x de
                   </span>
-                  <span className="text-5xl md:text-6xl font-black font-impact tracking-wider text-brand-gradient">
+                  <span className="text-4xl md:text-5xl font-black font-impact tracking-wider text-brand-gradient">
                     R$ 1.197,01
                   </span>
                   <span className="text-[var(--color-brand-dark)]/60 text-sm block mt-2 font-secondary">
