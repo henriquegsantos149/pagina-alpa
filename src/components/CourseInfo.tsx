@@ -97,7 +97,7 @@ export default function CourseInfo() {
               alt="Selo MEC" 
               className="h-20 w-auto object-contain mb-3 group-hover:scale-105 transition-transform"
             />
-            <h3 className="text-base font-bold text-[var(--color-brand-primary-dark)] uppercase tracking-wider">Nota 5 no MEC</h3>
+            <h3 className="text-base font-bold text-[var(--color-brand-primary-dark)] uppercase tracking-wider">Anhanguera: nota 5 no MEC em EaD</h3>
           </motion.a>
         </motion.div>
 
